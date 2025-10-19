@@ -1,7 +1,14 @@
+"""
+This module defines the configuration settings for the application.
+"""
 from pydantic_settings import BaseSettings
 from pydantic import Field
 
+
 class Config(BaseSettings):
+    """
+    Configuration settings for the application.
+    """
     ENV: str = Field(default="development", env="ENV")
     SERVICE_NAME: str = Field(default="algorithm-visualizer-backend", env="SERVICE_NAME")
     APP_VERSION: str = Field(default="1.0.0", env="APP_VERSION")

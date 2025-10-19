@@ -1,0 +1,27 @@
+"""
+This module defines the tags associated with various algorithms.
+"""
+
+
+class Tags:
+    ARRAY = "array"
+    SORTING = "sorting"
+    TREE = "tree"
+    DATA_STRUCTURE = "data structure"
+    GRAPH = "graph"
+    DYNAMIC_PROGRAMMING = "dynamic programming"
+    STRING = "string"
+    SEARCHING = "searching"
+    MATHEMATICS = "mathematics"
+    GREEDY = "greedy"
+    BACKTRACKING = "backtracking"
+    DIVIDE_AND_CONQUER = "divide and conquer"
+    LINKED_LIST = "linked list"
+    STACK = "stack"
+    QUEUE = "queue"
+    HEAP = "heap"
+    HASH_TABLE = "hash table"
+    BINARY_TREE = "binary tree"
+    TRIE = "trie"
+    GRAPH_TRAVERSAL = "graph traversal"
+    PATHFINDING = "pathfinding"

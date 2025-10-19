@@ -1,3 +1,6 @@
+"""
+This module initializes the FastAPI application with configuration and logging.
+"""
 from fastapi import FastAPI
 from contextlib import asynccontextmanager
 

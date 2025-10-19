@@ -1,3 +1,6 @@
+"""
+This module sets up the logging configuration for the application.
+"""
 import logging
 import coloredlogs
 from app.core.config import config
